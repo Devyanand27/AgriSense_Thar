@@ -1,0 +1,6 @@
+{
+  "name": "AgriSense Thar",
+  "description": "Multimodal crop stress & yield forecasting platform with Gemini-powered Crop Leaf Triage in English, Urdu, and Sindhi for smallholder farmers in Tharparkar, Sindh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
