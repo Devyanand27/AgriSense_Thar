@@ -90,7 +90,7 @@ Target Region: Whole Tharparkar (Thar + Parkar) & Arid Sindh — Mithi, Nagarpar
 Target Crops: Guar (Cluster Bean), Bajra (Pearl Millet), Sesame (Til), Castor (Arandi)
 Languages Supported: English, Urdu (اردو), Sindhi (سنڌي) with dynamic RTL layout support
 Stage: Proof of Concept (PoC) — Zero-Hardware Microclimate + Multimodal Gemini Triage
-Team: Duropati (Team Leader), Devya Nand, Shaheen, Priya Nand
+Team: Duropati Rathi(Team Leader), Devya Nand, Dr. Qurat ul ain Shaheen, Priya Nand
 
 1. Core Pain Point (Why Generic Leaf Diagnosis Is Not Enough)
 Generic leaf-disease apps (e.g., Plantix) already exist, yet smallholder farmers in Tharparkar still suffer severe Kharif losses because:
@@ -256,7 +256,7 @@ function buildStandaloneSlidesHtml(diagnostics?: ModelDiagnostics, weather?: Wea
     <h1>Team AgriSense Thar</h1>
     <p class="sub">Ready for 2-week field benchmarking across Thar & Parkar with Sindh extension officers.</p>
     <div class="grid2">
-      <div class="card"><h3>Duropati — Team Leader</h3><p>Concept, project planning, system design, testing review, and PRD</p></div>
+      <div class="card"><h3>Duropati Rathi— Team Leader</h3><p>Concept, project planning, system design, testing review, and PRD</p></div>
       <div class="card"><h3>Devya Nand</h3><p>5-area weather feed, 10-zone farm data setup,  desert stress tracking, 2-step AI advice Implementation</p></div>
       <div class="card"><h3>Dr.Qurat ul ain Shaheen</h3><p>PRD, project scoping, human validation, slides, and presentation</p></div>
       <div class="card"><h3>Priya Nand</h3><p>UI design, crop photo checking, and English/Urdu/Sindhi layout</p></div>
@@ -592,10 +592,10 @@ export default function PrdAndSlidesPanel({
               <div className="space-y-4">
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
                   {[
-                    { name: 'Duropati', role: 'Team Leader', focus: 'Architecture, Multimodal ML & Product' },
-                    { name: 'Devya Nand', role: 'Team Member', focus: 'Agronomic Data Pipeline & Features' },
-                    { name: 'Shaheen', role: 'Team Member', focus: 'Gemini Leaf Triage & RTL Localization' },
-                    { name: 'Priya Nand', role: 'Team Member', focus: 'Dashboard UI, Audit & Field Validation' },
+                    { name: 'Duropati Rathi', role: 'Team Leader', focus: 'Concept, project planning, system design, testing review, and PRD' },
+                    { name: 'Devya Nand', role: 'Team Member', focus: '5-area weather feed, 10-zone farm data setup,  desert stress tracking, 2-step AI advice Implementation' },
+                    { name: 'Dr.Qurat ul ain Shaheen', role: 'Team Member', focus: 'PRD, project scoping, human validation, slides, and presentation' },
+                    { name: 'Priya Nand', role: 'Team Member', focus: 'UI design, crop photo checking, and English/Urdu/Sindhi layout' },
                   ].map((m) => (
                     <div key={m.name} className="bg-white border border-slate-200 rounded-xl p-4">
                       <div className="flex items-center justify-between gap-2">
