@@ -8,10 +8,10 @@ interface ModelAuditPanelProps {
 }
 
 const TEAM_MEMBERS = [
-  { name: 'Duropati', isLeader: true, focus: 'Project Architecture, Multimodal ML & Product Lead' },
-  { name: 'Devya Nand', isLeader: false, focus: 'Agronomic Data Pipeline & Feature Engineering' },
-  { name: 'Shaheen', isLeader: false, focus: 'Gemini Leaf Triage & Multilingual Localization' },
-  { name: 'Priya Nand', isLeader: false, focus: 'UI/UX Dashboard, Validation Audit & Field Testing' },
+  { name: 'Duropati', isLeader: true, focus: 'Concept, project planning, system design, testing review, and PRD Product Lead' },
+  { name: 'Devya Nand', isLeader: false, focus: '5-area weather feed, 10-zone farm data setup,  desert stress tracking, 2-step AI advice Implementation' },
+  { name: 'Dr. Qurat ul ain Shaheen', isLeader: false, focus: 'PRD, project scoping, human validation, slides, and presentation' },
+  { name: 'Priya Nand', isLeader: false, focus: 'UI design, crop photo checking, and English/Urdu/Sindhi layout' },
 ];
 
 export default function ModelAuditPanel({ diagnostics, lang }: ModelAuditPanelProps) {
