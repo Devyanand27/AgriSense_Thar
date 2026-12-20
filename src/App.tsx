@@ -787,7 +787,7 @@ export default function App() {
       <footer className="mt-auto bg-white border-t border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
           <p>
-            <strong className="text-slate-700">AgriSense Thar</strong> · Team: Duropati (Leader), Devya Nand, Shaheen, Priya Nand
+            <strong className="text-slate-700">AgriSense Thar</strong> · Team: Duropati Rathi(Team Leader), Devya Nand, Dr. Qurat ul ain Shaheen, Priya Nand
           </p>
           <p className="text-amber-900 font-medium">
             Whole Tharparkar (Thar + Parkar) · Open-Meteo 5-Zone Weather · Simulated IoT Soil Probe &amp; SAVI Proxy
