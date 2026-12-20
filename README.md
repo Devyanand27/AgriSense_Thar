@@ -3,9 +3,9 @@
 Multimodal Crop Stress, Yield Forecast & Gemini-Powered Crop Leaf Triage for smallholder farmers in **Tharparkar, Sindh (Mithi / Umerkot)**.
 
 ## Team Members
-- **Duropati** — Team Leader
+- **Duropati Rathi** — Team Leader
 - **Devya Nand**
-- **Shaheen**
+- **Dr.Qurat ul ain Shaheen**
 - **Priya Nand**
 
 ## Key Capabilities
