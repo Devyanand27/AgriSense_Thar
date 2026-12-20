@@ -256,10 +256,10 @@ function buildStandaloneSlidesHtml(diagnostics?: ModelDiagnostics, weather?: Wea
     <h1>Team AgriSense Thar</h1>
     <p class="sub">Ready for 2-week field benchmarking across Thar & Parkar with Sindh extension officers.</p>
     <div class="grid2">
-      <div class="card"><h3>Duropati — Team Leader</h3><p>Project Architecture, Multimodal ML & Product Strategy</p></div>
-      <div class="card"><h3>Devya Nand</h3><p>Agronomic Data Pipeline & Feature Engineering</p></div>
-      <div class="card"><h3>Shaheen</h3><p>Gemini 2-Step Leaf Triage & Sindhi/Urdu Localization</p></div>
-      <div class="card"><h3>Priya Nand</h3><p>Dashboard UX, Validation Audit & Field Testing</p></div>
+      <div class="card"><h3>Duropati — Team Leader</h3><p>Concept, project planning, system design, testing review, and PRD</p></div>
+      <div class="card"><h3>Devya Nand</h3><p>5-area weather feed, 10-zone farm data setup,  desert stress tracking, 2-step AI advice Implementation</p></div>
+      <div class="card"><h3>Dr.Qurat ul ain Shaheen</h3><p>PRD, project scoping, human validation, slides, and presentation</p></div>
+      <div class="card"><h3>Priya Nand</h3><p>UI design, crop photo checking, and English/Urdu/Sindhi layout</p></div>
     </div>
   </section>
 
